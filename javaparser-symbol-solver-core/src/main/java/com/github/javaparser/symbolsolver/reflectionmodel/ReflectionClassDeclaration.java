@@ -412,3 +412,4 @@ public class ReflectionClassDeclaration extends AbstractClassDeclaration
         return new ReferenceTypeImpl(typeSolver.getSolvedJavaLangObject());
     }
         }
+}
