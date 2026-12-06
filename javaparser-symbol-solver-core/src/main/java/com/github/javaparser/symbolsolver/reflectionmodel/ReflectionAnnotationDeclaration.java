@@ -229,3 +229,4 @@ public class ReflectionAnnotationDeclaration extends AbstractTypeDeclaration
         return clazz.getAnnotation(Inherited.class) != null;
     }
         }
+}
