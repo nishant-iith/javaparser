@@ -533,3 +533,4 @@ public class ReflectionInterfaceDeclaration extends AbstractTypeDeclaration
         return Collections.emptyList();
     }
         }
+}
