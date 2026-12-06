@@ -314,6 +314,11 @@ public class ReflectionClassDeclaration extends AbstractClassDeclaration
     }
 
     @Override
+    public Set<ResolvedAnnotationDeclaration> getDeclaredAnnotations() {
+        return reflectionClassAdapter.getDeclaredAnnotations();
+    }
+
+    @Override
     public boolean hasDirectlyAnnotation(String canonicalName) {
         return reflectionClassAdapter.hasDirectlyAnnotation(canonicalName);
     }
@@ -406,4 +411,4 @@ public class ReflectionClassDeclaration extends AbstractClassDeclaration
     protected ResolvedReferenceType object() {
         return new ReferenceTypeImpl(typeSolver.getSolvedJavaLangObject());
     }
-}
+        }
