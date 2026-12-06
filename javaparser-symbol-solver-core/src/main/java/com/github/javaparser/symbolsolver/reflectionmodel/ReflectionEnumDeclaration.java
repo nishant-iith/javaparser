@@ -272,3 +272,4 @@ public class ReflectionEnumDeclaration extends AbstractTypeDeclaration
         return reflectionClassAdapter.getConstructors();
     }
         }
+}
