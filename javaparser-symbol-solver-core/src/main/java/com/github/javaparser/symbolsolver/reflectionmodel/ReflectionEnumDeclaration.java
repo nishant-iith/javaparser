@@ -182,6 +182,11 @@ public class ReflectionEnumDeclaration extends AbstractTypeDeclaration
     }
 
     @Override
+    public Set<ResolvedAnnotationDeclaration> getDeclaredAnnotations() {
+        return reflectionClassAdapter.getDeclaredAnnotations();
+    }
+
+    @Override
     public boolean hasDirectlyAnnotation(String qualifiedName) {
         return reflectionClassAdapter.hasDirectlyAnnotation(qualifiedName);
     }
@@ -266,4 +271,4 @@ public class ReflectionEnumDeclaration extends AbstractTypeDeclaration
     public List<ResolvedConstructorDeclaration> getConstructors() {
         return reflectionClassAdapter.getConstructors();
     }
-}
+        }
